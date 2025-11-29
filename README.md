@@ -6,7 +6,7 @@ The system notifies the user about cookies and allows them to **accept all, decl
 
 ## Demo
 
-Here the live link: [Cookie site](https://harpreetkaur2201.github.io/cookies/)
+Here the live link: [Cookie sites](https://harpreetkaur2201.github.io/harpreet_kaur_API_assignment_2/)
 
 
 ## Features
